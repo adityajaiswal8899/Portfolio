@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Projects Showcase by Aditya Jaiswal. E-Commerce, School Management, Portfolio, Weather app, QR Generator, and AI Creator.">
+  <title>Projects Portfolio | Aditya Jaiswal</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">
+      WORK<span class="text-gradient">.</span>
+    </div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Canvas Particles Background -->
+  <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+  <!-- Interactive Floating Neon Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="header" id="header">
+    <nav class="navbar glass-panel">
+      <a href="index.html" class="logo">
+        ADITYA<span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="projects.html?filter=internship" class="nav-link">Internships</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu Toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Projects Showcase Section -->
+  <section class="section projects-showcase-section" style="padding-top: 8rem;">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-subtitle">Showcase</span>
+        <h2 class="section-title">Crafted Masterpieces</h2>
+      </div>
+
+      <!-- Filter and Search Bar -->
+      <div class="projects-filter-bar reveal">
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All</button>
+          <button class="filter-tab" data-filter="frontend">Frontend</button>
+          <button class="filter-tab" data-filter="programming">Programming</button>
+          <button class="filter-tab" data-filter="databases">Databases</button>
+          <button class="filter-tab" data-filter="internship">Internship</button>
+        </div>
+
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="project-search" class="search-input" placeholder="Search by name, tag..."
+            aria-label="Search Projects">
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="grid-3" id="projects-grid" style="margin-top: 2rem;">
+
+        <!-- Project 1 -->
+        <div class="project-card-item reveal" data-category="frontend">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-ecommerce.jpg" alt="E-Commerce Website">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">E-Commerce Store</h3>
+              <p class="project-desc">
+                An immersive shopping template with a sliding product gallery, cart storage validation, and checkout
+                animations.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Tailwind</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card-item reveal" data-category="databases" style="transition-delay: 0.1s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-school.jpg" alt="School Management System">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">School Database System</h3>
+              <p class="project-desc">
+                A custom administration dashboard to control students reports, courses details, and fees profiles in a
+                secure environment.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">MySQL</span>
+                <span class="project-tag">SQL Developer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card-item reveal" data-category="frontend" style="transition-delay: 0.2s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-portfolio.jpg" alt="Portfolio Website">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title"> Portfolio</h3>
+              <p class="project-desc">
+                This beautiful space showcase website, emphasizing fluid cursor movement, particle arrays, and custom
+                timelines.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">Vanilla JS</span>
+                <span class="project-tag">SEO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card-item reveal" data-category="frontend">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-weather.png" alt="Weather App">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Real-time Weather App</h3>
+              <p class="project-desc">
+                API connected weather hub showing live temperature, wind speed, forecasts, and responsive backdrop
+                styling changes.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Weather API</span>
+                <span class="project-tag">Flexbox CSS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card-item reveal" data-category="programming" style="transition-delay: 0.1s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-qr.jpg" alt="QR Code Generator">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">QR Code Utility</h3>
+              <p class="project-desc">
+                High-quality QR code generator script with customizable pixel styling, embedding options, and desktop
+                packaging.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">Pillow</span>
+                <span class="project-tag">Tkinter GUI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card-item reveal" data-category="programming" style="transition-delay: 0.2s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-ai.jpg" alt="AI Post Creator">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">AI Social Banner Generator</h3>
+              <p class="project-desc">
+                Automated publishing assistant pulling layout parameters and copywriting suggestions from generative API
+                keys.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">Gemini API</span>
+                <span class="project-tag">Pillow AI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7 -->
+        <div class="project-card-item reveal" data-category="frontend">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-ecommerce.jpg" alt="Frontend Developer Intern Project - SunsysTechsol">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Frontend Developer Intern Project - SunsysTechsol</h3>
+              <p class="project-desc">
+                Developed responsive React components, modern dashboards, and optimized web performance for client-facing interfaces.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">HTML5/CSS3</span>
+                <span class="project-tag">Git/GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8 -->
+        <div class="project-card-item reveal" data-category="databases" style="transition-delay: 0.15s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-school.jpg" alt="Data Analyst Intern Project - SkillManthan">
+              <div class="project-overlay">
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Github Repo"><i
+                    class="fa-brands fa-github"></i></a>
+                <a href="https://github.com" target="_blank" class="btn-icon-circle" aria-label="Live Demo"><i
+                    class="fa-solid fa-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Data Analyst Intern Project - SkillManthan</h3>
+              <p class="project-desc">
+                Created interactive Power BI dashboards, analyzed datasets, and executed SQL query scripts for data pipelines.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Power BI</span>
+                <span class="project-tag">SQL</span>
+                <span class="project-tag">Excel</span>
+                <span class="project-tag">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Internship Card 1 -->
+        <div class="project-card-item reveal" data-category="internship">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-intern-frontend.png" alt="Frontend Developer Intern - SunsysTechsol">
+            </div>
+            <div class="project-info">
+              <span class="timeline-date" style="font-size: 0.8rem; color: var(--color-accent-blue); font-weight: 600;">2026 (2 Months)</span>
+              <h3 class="project-title" style="margin-top: 0.25rem;">Frontend Developer Intern</h3>
+              <h4 style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem; font-weight: 500;">SunsysTechsol Technology Pvt. Ltd.</h4>
+              <p class="project-desc" style="font-size: 0.9rem; line-height: 1.5; margin-bottom: 1rem;">
+                Developed responsive web interfaces using HTML, CSS, JavaScript, and React. Built reusable components and optimized website performance in a collaborative team environment.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">Git</span>
+                <span class="project-tag">GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Internship Card 2 -->
+        <div class="project-card-item reveal" data-category="internship" style="transition-delay: 0.15s;">
+          <div class="glass-panel project-card glow-card">
+            <div class="project-img-wrapper">
+              <img src="project-intern-data.png" alt="Data Analyst Intern - SkillManthan">
+            </div>
+            <div class="project-info">
+              <span class="timeline-date" style="font-size: 0.8rem; color: var(--color-accent-purple); font-weight: 600;">2025</span>
+              <h3 class="project-title" style="margin-top: 0.25rem;">Data Analyst Intern</h3>
+              <h4 style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1rem; font-weight: 500;">SkillManthan Technology Pvt. Ltd.</h4>
+              <p class="project-desc" style="font-size: 0.9rem; line-height: 1.5; margin-bottom: 1rem;">
+                Collected, cleaned, and analyzed datasets. Created interactive dashboards and reports using Excel and Power BI, performing SQL queries for data extraction.
+              </p>
+              <div class="project-tags">
+                <span class="project-tag">Excel</span>
+                <span class="project-tag">SQL</span>
+                <span class="project-tag">Power BI</span>
+                <span class="project-tag">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- No projects message -->
+      <div id="no-projects-msg" class="glass-panel"
+        style="display: none; text-align: center; padding: 3rem; margin-top: 3rem;">
+        <i class="fa-solid fa-face-frown" style="font-size: 3rem; color: var(--text-muted); margin-bottom: 1rem;"></i>
+        <h3>No Projects Found</h3>
+        <p>Try adjusting your search criteria or switching categories.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- About Widget -->
+        <div>
+          <a href="index.html" class="footer-logo">
+            ADITYA<span class="logo-dot"></span>
+          </a>
+          <p class="footer-desc">
+            BCA student and Full Stack Developer creating premium, responsive digital solutions with neat architectures.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="footer-social-icon" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="footer-social-icon" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social-icon" aria-label="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:aditya9236580156@gmail.com" class="footer-social-icon" aria-label="Email"><i
+                class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume & Timeline</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="contact.html">Contact & FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#services">Frontend Development</a></li>
+            <li><a href="about.html#services">Python Programming</a></li>
+            <li><a href="about.html#services">Database Solutions</a></li>
+            <li><a href="about.html#services">UI/UX Design</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter subscription -->
+        <div>
+          <h3 class="footer-title">Newsletter</h3>
+          <p class="footer-newsletter-text">Subscribe to get notifications about latest coding projects and blog
+            articles.</p>
+          <form class="footer-newsletter-form"
+            onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email" required aria-label="Newsletter Email">
+            <button type="submit">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aditya Jaiswal. All rights reserved. Crafted with <i class="fa-solid fa-heart"
+            style="color: #ff3366;"></i> in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+  <script src="components.js"></script>
+</body>
+
+</html>

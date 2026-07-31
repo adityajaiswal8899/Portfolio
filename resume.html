@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Resume & Academic Timeline of Aditya Jaiswal. BCA Student and Full Stack Developer. Code productivity and qualifications.">
+  <title>Resume & Timeline | Aditya Jaiswal</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">
+      RESUME<span class="text-gradient">.</span>
+    </div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Canvas Particles Background -->
+  <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+  <!-- Interactive Floating Neon Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="header" id="header">
+    <nav class="navbar glass-panel">
+      <a href="index.html" class="logo">
+        ADITYA<span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="projects.html?filter=internship" class="nav-link">Internships</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu Toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Resume Main Section -->
+  <section class="section resume-section" style="padding-top: 8rem;">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-subtitle">Qualifications</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+
+      <div style="text-align: center; margin-bottom: 4rem;" class="reveal">
+        <a href="aditya-jaiswal-resume.pdf" download class="btn btn-primary">
+          Download PDF Resume <i class="fa-solid fa-download"></i>
+        </a>
+      </div>
+
+      <!-- Timeline wrapper -->
+      <div class="timeline-container">
+
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="glass-panel timeline-card">
+            <span class="timeline-date">2026 (2 Months)</span>
+            <h3 class="timeline-title">Frontend Developer Intern</h3>
+            <h4 class="timeline-subtitle" style="color: var(--color-accent-blue)">SunsysTechsol Technology Pvt. Ltd. <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: normal;">(Remote)</span></h4>
+            <div style="margin-top: 1rem; margin-bottom: 1.5rem;">
+              <ul style="list-style-type: none; padding-left: 0; margin-bottom: 0;">
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-blue); font-size: 0.85rem;"></i>
+                  Developed responsive and modern web interfaces using HTML, CSS, JavaScript, and React.
+                </li>
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-blue); font-size: 0.85rem;"></i>
+                  Built reusable UI components and optimized website performance.
+                </li>
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-blue); font-size: 0.85rem;"></i>
+                  Worked on real-world frontend development projects and collaborated with the team.
+                </li>
+              </ul>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">HTML</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">CSS</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">JavaScript</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">React</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">Git</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item reveal-left" style="transition-delay: 0.15s;">
+          <div class="timeline-dot"><i class="fa-solid fa-chart-simple"></i></div>
+          <div class="glass-panel timeline-card">
+            <span class="timeline-date">2025</span>
+            <h3 class="timeline-title">Data Analyst Intern</h3>
+            <h4 class="timeline-subtitle" style="color: var(--color-accent-purple)">SkillManthan Technology Pvt. Ltd. <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: normal;">(Remote)</span></h4>
+            <div style="margin-top: 1rem; margin-bottom: 1.5rem;">
+              <ul style="list-style-type: none; padding-left: 0; margin-bottom: 0;">
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-purple); font-size: 0.85rem;"></i>
+                  Collected, cleaned, and analyzed datasets.
+                </li>
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-purple); font-size: 0.85rem;"></i>
+                  Created dashboards and reports using Excel and Power BI.
+                </li>
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-purple); font-size: 0.85rem;"></i>
+                  Performed SQL queries for data extraction and analysis.
+                </li>
+                <li style="margin-bottom: 0.5rem; position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--text-secondary);">
+                  <i class="fa-solid fa-circle-check" style="position: absolute; left: 0; top: 4px; color: var(--color-accent-purple); font-size: 0.85rem;"></i>
+                  Generated insights to support business decisions.
+                </li>
+              </ul>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem;">
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">Excel</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">SQL</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">Power BI</span>
+              <span class="project-tag" style="font-size: 0.75rem; border-color: var(--glass-border); color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 0.25rem 0.6rem; border-radius: var(--radius-sm);">Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-item reveal-left" style="transition-delay: 0.3s;">
+          <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="glass-panel timeline-card">
+            <span class="timeline-date">2024-2027 Present</span>
+            <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+            <h4 class="timeline-subtitle" style="color: var(--color-accent-blue)">Maharishi University of Information
+              Technology</h4>
+            <p>
+              Deepening knowledge in HTML,CSS,JavaScript,python,SQL databases and object-oriented concepts.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="timeline-item reveal-left" style="transition-delay: 0.45s;">
+          <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+          <div class="glass-panel timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3 class="timeline-title">Senior Secondary School Education (XII)</h3>
+            <h4 class="timeline-subtitle" style="color: var(--color-accent-purple)">UP Board - Science Stream</h4>
+            <p>
+              Acquired fundamental analytical capabilities in mathematics, physics, and computer science concepts.
+              Developed interest in programming via beginner language courses.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Item 5 -->
+        <div class="timeline-item reveal-left" style="transition-delay: 0.6s;">
+          <div class="timeline-dot"><i class="fa-solid fa-child"></i></div>
+          <div class="glass-panel timeline-card">
+            <span class="timeline-date">2022</span>
+            <h3 class="timeline-title">Secondary School Education (X)</h3>
+            <h4 class="timeline-subtitle" style="color: var(--text-muted)">UP Board</h4>
+            <p>
+              Completed basic high school education, obtaining high marks. Active in science clubs and logical reasoning
+              competitions.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GitHub Activity Calendar Section -->
+      <div class="github-grid-section reveal">
+        <div class="section-header" style="margin-bottom: 2rem;">
+          <span class="section-subtitle">Productivity</span>
+          <h2 class="section-title">Coding Activity</h2>
+        </div>
+
+        <div class="glass-panel github-grid-card">
+          <div class="github-grid-header">
+            <div class="github-grid-title"><i class="fa-brands fa-github" style="margin-right:0.5rem"></i>
+              aditya-jaiswal contributions</div>
+            <div class="github-grid-legend">
+              <span>Less</span>
+              <div class="github-grid-box" style="background: var(--bg-tertiary); display: inline-block;"></div>
+              <div class="github-grid-box"
+                style="background: rgba(var(--color-accent-blue-rgb), 0.15); display: inline-block;"></div>
+              <div class="github-grid-box"
+                style="background: rgba(var(--color-accent-blue-rgb), 0.35); display: inline-block;"></div>
+              <div class="github-grid-box"
+                style="background: rgba(var(--color-accent-blue-rgb), 0.65); display: inline-block;"></div>
+              <div class="github-grid-box"
+                style="background: rgba(var(--color-accent-blue-rgb), 0.95); display: inline-block;"></div>
+              <span>More</span>
+            </div>
+          </div>
+
+          <div class="github-grid-container" id="github-grid">
+            <!-- Dynamically populated by JS -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- About Widget -->
+        <div>
+          <a href="index.html" class="footer-logo">
+            ADITYA<span class="logo-dot"></span>
+          </a>
+          <p class="footer-desc">
+            BCA student and Frontend Developer creating premium, responsive digital solutions with neat architectures.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="footer-social-icon" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="footer-social-icon" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social-icon" aria-label="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:aditya9236580156@gmail.com" class="footer-social-icon" aria-label="Email"><i
+                class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume & Timeline</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="contact.html">Contact & FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#services">Frontend Development</a></li>
+            <li><a href="about.html#services">Python Programming</a></li>
+            <li><a href="about.html#services">Database Solutions</a></li>
+            <li><a href="about.html#services">UI/UX Design</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter subscription -->
+        <div>
+          <h3 class="footer-title">Newsletter</h3>
+          <p class="footer-newsletter-text">Subscribe to get notifications about latest coding projects and blog
+            articles.</p>
+          <form class="footer-newsletter-form"
+            onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email" required aria-label="Newsletter Email">
+            <button type="submit">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aditya Jaiswal. All rights reserved. Crafted with <i class="fa-solid fa-heart"
+            style="color: #ff3366;"></i> in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+  <script src="components.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Aditya Jaiswal - BCA student & Full Stack Developer. Frequently asked questions, details, and message form.">
+  <title>Contact & FAQ | Aditya Jaiswal</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">
+      CONTACT<span class="text-gradient">.</span>
+    </div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Canvas Particles Background -->
+  <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+  <!-- Interactive Floating Neon Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="header" id="header">
+    <nav class="navbar glass-panel">
+      <a href="index.html" class="logo">
+        ADITYA<span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="projects.html?filter=internship" class="nav-link">Internships</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        
+        <button class="hamburger" id="hamburger" aria-label="Menu Toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contact Form & Info Grid -->
+  <section class="section contact-section" style="padding-top: 8rem;">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-subtitle">Communication</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+
+      <div class="grid-2 contact-grid">
+        
+        <!-- Contact Cards (Left) -->
+        <div class="contact-info-list reveal-left">
+          
+          <div class="glass-panel contact-info-card glow-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-info-content">
+              <h3>Email Me</h3>
+              <p><a href="mailto:aditya9236580156@gmail.com" class="glow-text">aditya9236580156@gmail.com</a></p>
+              <p style="font-size:0.8rem; color:var(--text-muted)">Always responsive to queries</p>
+            </div>
+          </div>
+
+          <div class="glass-panel contact-info-card glow-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-info-content">
+              <h3>Location</h3>
+              <p>Lucknow, Uttar Pradesh, India</p>
+              <p style="font-size:0.8rem; color:var(--text-muted)">Maharishi University of Information Technology, Lucknow</p>
+            </div>
+          </div>
+
+          <div class="glass-panel contact-info-card glow-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div class="contact-info-content">
+              <h3>Availability</h3>
+              <p>Frontend Intern Open</p>
+              <p style="font-size:0.8rem; color:var(--text-muted)">Available for interviews</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Contact Form (Right) -->
+        <div class="reveal-right">
+          <form id="contact-form" class="glass-panel contact-form" novalidate>
+            
+            <div class="form-group">
+              <input type="text" id="form-name" name="name" class="form-control" placeholder=" " required>
+              <label for="form-name" class="form-label">Your Name</label>
+              <div class="form-error">Please fill in your name.</div>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="form-email" name="email" class="form-control" placeholder=" " required>
+              <label for="form-email" class="form-label">Email Address</label>
+              <div class="form-error">Please enter a valid email address.</div>
+            </div>
+
+            <div class="form-group">
+              <input type="text" id="form-subject" name="subject" class="form-control" placeholder=" " required>
+              <label for="form-subject" class="form-label">Subject</label>
+              <div class="form-error">Subject must be at least 3 characters long.</div>
+            </div>
+
+            <div class="form-group">
+              <textarea id="form-message" name="message" class="form-control" placeholder=" " required></textarea>
+              <label for="form-message" class="form-label">Your Message</label>
+              <div class="form-error">Message must be at least 5 characters long.</div>
+            </div>
+
+            <div class="form-group" style="display: flex; gap: 0.75rem; align-items: center; padding-left: 0.5rem; margin-bottom: 2.5rem;">
+              <input type="checkbox" id="form-internship" name="internship" style="width: 20px; height: 20px; accent-color: var(--color-accent-blue); cursor: pointer;">
+              <label for="form-internship" style="font-size: 0.95rem; color: var(--text-secondary); cursor: pointer; user-select: none;">This inquiry is regarding an Internship / Hiring opportunity</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              Send Message <i class="fa-solid fa-paper-plane" style="margin-left:0.5rem"></i>
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+
+      <!-- FAQ Section (Below Form) -->
+      <div class="faq-section reveal">
+        <div class="section-header" style="margin-bottom: 3rem;">
+          <span class="section-subtitle">Assistance</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          
+          <div class="glass-panel faq-item">
+            <div class="faq-question">
+              <span>What technologies do you specialize in?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                I specialize in Frontend web development (building high-quality templates using HTML5, CSS3, Vanilla ES6 JavaScript, Tailwind CSS, and Bootstrap) and Python programming (scripts automation, data handling, and local tool pipelines).
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-panel faq-item">
+            <div class="faq-question">
+              <span>Are you open to freelance projects or internships?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Yes, absolutely! I am seeking opportunities to work as a frontend developer intern or assist on python desktop logic utilities. Let's connect!
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-panel faq-item">
+            <div class="faq-question">
+              <span>What is your current educational background?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                I am currently pursuing my Bachelor of Computer Applications (BCA) at Maharishi University of Information Technology, which provides me with a solid foundation in computer science, database structures, and programming theory.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-panel faq-item">
+            <div class="faq-question">
+              <span>How can I download your resume?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                You can download my verified resume directly from the Resume section, or drop me a message using this contact page form!
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- About Widget -->
+        <div>
+          <a href="index.html" class="footer-logo">
+            ADITYA<span class="logo-dot"></span>
+          </a>
+          <p class="footer-desc">
+            BCA student and Full Stack Developer creating premium, responsive digital solutions with neat architectures.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="footer-social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="footer-social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:aditya9236580156@gmail.com" class="footer-social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume & Timeline</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="contact.html">Contact & FAQ</a></li>
+          </ul>
+        </div>
+        
+        <!-- Services Links -->
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#services">Frontend Development</a></li>
+            <li><a href="about.html#services">Python Programming</a></li>
+            <li><a href="about.html#services">Database Solutions</a></li>
+            <li><a href="about.html#services">UI/UX Design</a></li>
+          </ul>
+        </div>
+        
+        <!-- Newsletter subscription -->
+        <div>
+          <h3 class="footer-title">Newsletter</h3>
+          <p class="footer-newsletter-text">Subscribe to get notifications about latest coding projects and blog articles.</p>
+          <form class="footer-newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email" required aria-label="Newsletter Email">
+            <button type="submit">Join</button>
+          </form>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aditya Jaiswal. All rights reserved. Crafted with <i class="fa-solid fa-heart" style="color: #ff3366;"></i> in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+  <script src="components.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Aditya Jaiswal's Premium Personal Portfolio. Full Stack Developer, Python Programmer, and BCA Student. Explore projects, skills, certificates, and contact me.">
+  <meta name="keywords"
+    content="Aditya Jaiswal, Full Stack Developer, BCA Student, Python Programmer, Web Developer Portfolio, Glassmorphism UI, Responsive Web Design">
+  <meta name="author" content="Aditya Jaiswal">
+
+  <title>Aditya Jaiswal | Full Stack Developer & BCA Student</title>
+
+  <!-- CSS Links -->
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">
+      ADITYA<span class="text-gradient">.</span>
+    </div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+  </div>
+
+  <!-- Canvas Particles Background -->
+  <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+  <!-- Interactive Floating Neon Blobs -->
+  <div class="bg-blobs">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+    <div class="bg-blob blob-3"></div>
+  </div>
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="header" id="header">
+    <nav class="navbar glass-panel">
+      <a href="index.html" class="logo">
+        ADITYA<span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="projects.html?filter=internship" class="nav-link">Internships</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+        <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu Toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="section hero-section flex-center" style="min-height: 100vh; padding-top: 8rem;">
+    <div class="container">
+      <div class="grid-2" style="align-items: center;">
+
+        <!-- Hero Text -->
+        <div class="hero-content reveal-left">
+          <div class="hero-greeting">Welcome to my space</div>
+          <h1 class="hero-name">Aditya Jaiswal</h1>
+
+          <div class="hero-title-container">
+            <span>I am a </span>
+            <span class="typing-text" data-words='["BCA Student", "Frontend Developer", "Problem Solver"]'></span>
+          </div>
+
+          <p style="font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px;">
+            Crafting premium, user-centric web applications and building intelligent Python integrations. Passionate
+            about turning complex logic into interactive digital masterpieces.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="contact.html" class="btn btn-primary">Hire Me <i class="fa-solid fa-paper-plane"></i></a>
+            <a href="projects.html" class="btn btn-secondary">View Projects <i class="fa-solid fa-code"></i></a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com" target="_blank" class="hero-social-link" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="hero-social-link" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com" target="_blank" class="hero-social-link" aria-label="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Hero Profile Image -->
+        <div class="hero-image-container reveal-right">
+          <div class="hero-ring" data-parallax-factor="12"></div>
+          <div class="hero-image-wrapper glow-card" data-parallax-factor="-10">
+            <img src="profile.jpg" alt="Aditya Jaiswal Profile">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="section stats-section" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="grid-4 stats-grid">
+
+        <div class="glass-panel stat-card reveal">
+          <div class="stat-number text-gradient glow-text" data-count="6" data-suffix="+">0+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+
+        <div class="glass-panel stat-card reveal" style="transition-delay: 0.1s;">
+          <div class="stat-number text-gradient glow-text" data-count="10" data-suffix="+">0+</div>
+          <div class="stat-label">Skills Mastered</div>
+        </div>
+
+        <div class="glass-panel stat-card reveal" style="transition-delay: 0.2s;">
+          <div class="stat-number text-gradient glow-text" data-count="7" data-suffix="+">0+</div>
+          <div class="stat-label">Certificates Earned</div>
+        </div>
+
+        <div class="glass-panel stat-card reveal" style="transition-delay: 0.3s;">
+          <div class="stat-number text-gradient glow-text" data-count="100" data-suffix="%">0%</div>
+          <div class="stat-label">Coding Dedication</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Testimonials</span>
+        <h2 class="section-title">What People Say</h2>
+      </div>
+
+      <div class="glass-panel testimonials-slider reveal">
+        <div class="testimonial-track" id="testimonial-track">
+
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">
+              "Aditya Jaiswal is an exceptional developer. His execution of the E-Commerce Website was outstanding,
+              demonstrating strong frontend development skills, responsive UI design, clean code practices, and the
+              ability to deliver high-quality work on time."
+            </p>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">
+              </div>
+              <div class="testimonial-info">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">
+              "Aditya Jaiswal is an exceptional developer. His execution of the Sales Dashboard project was outstanding,
+              demonstrating strong data visualization skills, interactive dashboard design, clean and maintainable code,
+              and the ability to present complex sales data in a clear and meaningful way. He consistently delivered
+              high-quality work on time."
+            </p>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">
+              </div>
+              <div class="testimonial-info">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">
+              "Aditya Jaiswal is an exceptional developer. His Portfolio Website showcases modern design, responsive
+              layouts, clean code, and strong attention to detail."
+            </p>
+            <div class="testimonial-user">
+              <div class="testimonial-avatar">
+              </div>
+              <div class="testimonial-info">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview Section -->
+  <section class="section blog-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Publications</span>
+        <h2 class="section-title">Latest Developer Insights</h2>
+      </div>
+
+      <div class="grid-3">
+
+        <!-- Blog 1 -->
+        <article class="glass-panel blog-card reveal">
+          <div class="blog-img-wrapper">
+            <img src="blog-1.jpg" alt="Blog 1 Cover">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> June 12, 2026</span>
+              <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="#" class="glow-text">Mastering Glassmorphism in Modern CSS</a></h3>
+            <p style="font-size:0.95rem; margin-bottom: 1.5rem;">
+              Discover how to build high-performance, blurred, glass-like elements using standard CSS backdrop-filters
+              and translucent borders.
+            </p>
+            <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog 2 -->
+        <article class="glass-panel blog-card reveal" style="transition-delay: 0.1s;">
+          <div class="blog-img-wrapper">
+            <img src="blog-2.jpg" alt="Blog 2 Cover">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> May 28, 2026</span>
+              <span><i class="fa-regular fa-clock"></i> 7 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="#" class="glow-text">Python Automation for Web Developers</a></h3>
+            <p style="font-size:0.95rem; margin-bottom: 1.5rem;">
+              How to write simple scripts to automate image compression, clean asset directories, and schedule
+              deployments seamlessly.
+            </p>
+            <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <!-- Blog 3 -->
+        <article class="glass-panel blog-card reveal" style="transition-delay: 0.2s;">
+          <div class="blog-img-wrapper">
+            <img src="blog-3.jpg" alt="Blog 3 Cover">
+          </div>
+          <div class="blog-content">
+            <div class="blog-meta">
+              <span><i class="fa-regular fa-calendar"></i> April 15, 2026</span>
+              <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="#" class="glow-text">BCA Journey: Classroom to Production</a></h3>
+            <p style="font-size:0.95rem; margin-bottom: 1.5rem;">
+              Bridging academic computer applications concepts with real-world industry standards, version control
+              systems, and collaborative development.
+            </p>
+            <a href="#" class="blog-read-more">Read Article <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- About Widget -->
+        <div>
+          <a href="index.html" class="footer-logo">
+            ADITYA<span class="logo-dot"></span>
+          </a>
+          <p class="footer-desc">
+            BCA student and Full Stack Developer creating premium, responsive digital solutions with neat architectures.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com" target="_blank" class="footer-social-icon" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="footer-social-icon" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a href="https://instagram.com" target="_blank" class="footer-social-icon" aria-label="Instagram"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="mailto:aditya9236580156@gmail.com" class="footer-social-icon" aria-label="Email"><i
+                class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer-title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About & Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume & Timeline</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="contact.html">Contact & FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div>
+          <h3 class="footer-title">Services</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#services">Frontend Development</a></li>
+            <li><a href="about.html#services">UI/UX Design</a></li>
+            <li><a href="about.html#services">Database Solutions</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter subscription -->
+        <div>
+          <h3 class="footer-title">Newsletter</h3>
+          <p class="footer-newsletter-text">Subscribe to get notifications about latest coding projects and blog
+            articles.</p>
+          <form class="footer-newsletter-form"
+            onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email" required aria-label="Newsletter Email">
+            <button type="submit">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aditya Jaiswal. All rights reserved. Crafted with <i class="fa-solid fa-heart"
+            style="color: #ff3366;"></i> in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JS Scripts -->
+  <script src="main.js"></script>
+  <script src="animations.js"></script>
+  <script src="components.js"></script>
+</body>
+
+</html>
+
+
+
